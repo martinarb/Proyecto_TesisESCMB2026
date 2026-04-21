@@ -1,0 +1,11 @@
+D:\Usuarios\Graciela\Desktop\Proyecto-Tesis-Talleres\SistemaGestionDeActividades.Models\bin\Debug\net10.0\SistemaGestionDeActividades.Models.deps.json
+D:\Usuarios\Graciela\Desktop\Proyecto-Tesis-Talleres\SistemaGestionDeActividades.Models\bin\Debug\net10.0\SistemaGestionDeActividades.Models.dll
+D:\Usuarios\Graciela\Desktop\Proyecto-Tesis-Talleres\SistemaGestionDeActividades.Models\bin\Debug\net10.0\SistemaGestionDeActividades.Models.pdb
+D:\Usuarios\Graciela\Desktop\Proyecto-Tesis-Talleres\SistemaGestionDeActividades.Models\obj\Debug\net10.0\SistemaGestionDeActividades.Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\Usuarios\Graciela\Desktop\Proyecto-Tesis-Talleres\SistemaGestionDeActividades.Models\obj\Debug\net10.0\SistemaGestionDeActividades.Models.AssemblyInfoInputs.cache
+D:\Usuarios\Graciela\Desktop\Proyecto-Tesis-Talleres\SistemaGestionDeActividades.Models\obj\Debug\net10.0\SistemaGestionDeActividades.Models.AssemblyInfo.cs
+D:\Usuarios\Graciela\Desktop\Proyecto-Tesis-Talleres\SistemaGestionDeActividades.Models\obj\Debug\net10.0\SistemaGestionDeActividades.Models.csproj.CoreCompileInputs.cache
+D:\Usuarios\Graciela\Desktop\Proyecto-Tesis-Talleres\SistemaGestionDeActividades.Models\obj\Debug\net10.0\SistemaGestionDeActividades.Models.dll
+D:\Usuarios\Graciela\Desktop\Proyecto-Tesis-Talleres\SistemaGestionDeActividades.Models\obj\Debug\net10.0\refint\SistemaGestionDeActividades.Models.dll
+D:\Usuarios\Graciela\Desktop\Proyecto-Tesis-Talleres\SistemaGestionDeActividades.Models\obj\Debug\net10.0\SistemaGestionDeActividades.Models.pdb
+D:\Usuarios\Graciela\Desktop\Proyecto-Tesis-Talleres\SistemaGestionDeActividades.Models\obj\Debug\net10.0\ref\SistemaGestionDeActividades.Models.dll

@@ -1,0 +1,5 @@
+D:\Usuarios\Graciela\Desktop\Proyecto-Tesis-Talleres\SistemaGestionDeActividades.AccesoDatos\obj\Debug\net10.0\SistemaGestionDeActividades.AccesoDatos.csproj.AssemblyReference.cache
+D:\Usuarios\Graciela\Desktop\Proyecto-Tesis-Talleres\SistemaGestionDeActividades.AccesoDatos\obj\Debug\net10.0\SistemaGestionDeActividades.AccesoDatos.GeneratedMSBuildEditorConfig.editorconfig
+D:\Usuarios\Graciela\Desktop\Proyecto-Tesis-Talleres\SistemaGestionDeActividades.AccesoDatos\obj\Debug\net10.0\SistemaGestionDeActividades.AccesoDatos.AssemblyInfoInputs.cache
+D:\Usuarios\Graciela\Desktop\Proyecto-Tesis-Talleres\SistemaGestionDeActividades.AccesoDatos\obj\Debug\net10.0\SistemaGestionDeActividades.AccesoDatos.AssemblyInfo.cs
+D:\Usuarios\Graciela\Desktop\Proyecto-Tesis-Talleres\SistemaGestionDeActividades.AccesoDatos\obj\Debug\net10.0\SistemaGestionDeActividades.AccesoDatos.csproj.CoreCompileInputs.cache

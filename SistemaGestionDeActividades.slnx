@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SistemaGestionDeActividades.AccesoDatos/SistemaGestionDeActividades.AccesoDatos.csproj" />
+  <Project Path="SistemaGestionDeActividades.AplicacionWeb/SistemaGestionDeActividades.AplicacionWeb.csproj" />
+  <Project Path="SistemaGestionDeActividades.LogicaNegocio/SistemaGestionDeActividades.LogicaNegocio.csproj" />
+  <Project Path="SistemaGestionDeActividades.Models/SistemaGestionDeActividades.Models.csproj" />
+</Solution>
